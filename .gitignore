@@ -39,3 +39,8 @@ cdn-server/.wget-hsts
 /cdn-server/ffmpeg
 /cdn-server/uploads
 /cdn-server/release
+/cdn-server/Closedoor-CDN2
+/cdn-server/servers-backup
+cdn-server/ssh-key-2026-11-26.key.pub
+cdn-server/ssh-key-2026-11-26.key
+cdn-server/curl_response

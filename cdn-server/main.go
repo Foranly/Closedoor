@@ -1308,7 +1308,7 @@ func main() {
 	// PORT ahí no tenía efecto y el servidor seguía usando el default.
 	fromEnvFile := loadDotEnv(".env")
 
-	port := getEnv("PORT", "24587")
+	port := getEnv("PORT", "8081")
 	uploadDir := getEnv("UPLOAD_DIR", "uploads")
 	switch {
 	case os.Getenv("PORT") == "":

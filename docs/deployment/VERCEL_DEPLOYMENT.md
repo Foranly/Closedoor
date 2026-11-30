@@ -76,8 +76,8 @@ toda la protección. El detalle está en
 | `/post/:id` | `/api/og-post` |
 | `/api/image-proxy` | host propio del CDN (`mapi.foranly.space:24633`) |
 | `/api/music/(.*)` | host propio de música (`mapi.foranly.space:24633`) |
-| `/cdn/(.*)` | servidor CDN de archivos primario (`api.foranly.cloud:24587`) |
-| `/cdn2/(.*)` | servidor CDN de archivos secundario (`api2.foranly.cloud:24633`) |
+| `/cdn/(.*)` | servidor CDN de archivos primario (`api.foranly.cloud:8081`) |
+| `/cdn2/(.*)` | servidor CDN de archivos secundario (`api2.foranly.cloud:8082`) |
 | `/(.*)` | `/index.html` (SPA, React Router) |
 
 ---

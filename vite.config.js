@@ -23,11 +23,11 @@ export default defineConfig({
   server: {
     proxy: {
       '^/cdn2(/|$)': {
-        target: process.env.CDN2_TARGET || 'http://api2.foranly.cloud:24633',
+        target: process.env.CDN2_TARGET || 'http://api2.foranly.cloud:8082',
         changeOrigin: true,
       },
       '^/cdn(/|$)': {
-        target: process.env.CDN_TARGET || 'http://api.foranly.cloud:24587',
+        target: process.env.CDN_TARGET || 'http://api.foranly.cloud:8081',
         changeOrigin: true,
       },
       '/api/image-proxy': {
