@@ -60,11 +60,11 @@
     },
     {
       "source": "/cdn/(.*)",
-      "destination": "http://api.foranly.cloud:24587/cdn/$1"
+      "destination": "http://api.foranly.cloud:8081/cdn/$1"
     },
     {
       "source": "/cdn2/(.*)",
-      "destination": "http://api2.foranly.cloud:24633/cdn2/$1"
+      "destination": "http://api2.foranly.cloud:8082/cdn2/$1"
     },
     {
       "source": "/(.*)",

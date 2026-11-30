@@ -149,10 +149,10 @@ function escapeHtml(str) {
 
 // ── CDN proxy targets ──
 // Los dos orígenes del CDN se distinguen por prefijo de path:
-//   /cdn/*    -> CDN_TARGET  (p. ej. http://api.foranly.cloud:24587)
-//   /cdn2/*   -> CDN2_TARGET (p. ej. http://api2.foranly.cloud:24633)
-const CDN_TARGET = process.env.CDN_TARGET || 'http://api.foranly.cloud:24587';
-const CDN2_TARGET = process.env.CDN2_TARGET || 'http://api2.foranly.cloud:24633';
+//   /cdn/*    -> CDN_TARGET  (p. ej. http://api.foranly.cloud:8081)
+//   /cdn2/*   -> CDN2_TARGET (p. ej. http://api2.foranly.cloud:8082)
+const CDN_TARGET = process.env.CDN_TARGET || 'http://api.foranly.cloud:8081';
+const CDN2_TARGET = process.env.CDN2_TARGET || 'http://api2.foranly.cloud:8082';
 
 // ── Forward CDN requests to the Go CDN server (fixes Mixed Content on HTTPS) ──
 const cdnProxy = (req, res) => {
